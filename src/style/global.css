@@ -1,0 +1,30 @@
+:root {
+  --sans-serif: arial, helvetica, sans-serif;
+}
+
+body {
+  font-family: var(--sans-serif);
+  line-height: 1.5em;
+  font-size: 11pt;
+}
+
+a[href] {
+   color: var(--theme-foreground-focus);
+}
+a[href]:hover,
+a[href]:focus {
+   color: var(--theme-foreground);
+}
+
+h1 {
+   text-align: center;
+   font-size: 18pt;
+   font-weight: normal;
+   color: var(--theme-foreground);
+}
+
+hr {
+   border-style: solid;
+   color: var(--theme-foreground);
+   margin: 0;
+}

@@ -1,0 +1,13 @@
+#observablehq-header ul {
+   padding-left: 0;
+   text-align: left;
+}
+
+#observablehq-header li {
+   display: inline;
+}
+
+#observablehq-header li a {
+   text-decoration: none;
+   padding-right: 1em;
+}
