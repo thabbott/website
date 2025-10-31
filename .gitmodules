@@ -1,6 +1,0 @@
-[submodule "themes/xmin"]
-	path = themes/xmin
-	url = https://github.com/yihui/hugo-xmin
-[submodule "public"]
-	path = public
-	url = https://thabbott@github.com/thabbott/thabbott.github.io
